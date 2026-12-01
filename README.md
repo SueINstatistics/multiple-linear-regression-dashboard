@@ -1,6 +1,6 @@
 # Multiple Linear Regression Dashboard
 
-**Live app: https://xxxisuuu.github.io/multiple-linear-regression-dashboard/**
+**Live app: https://sueinstatistics.github.io/multiple-linear-regression-dashboard/**
 (runs in your browser, no install; the first load takes about 10 seconds)
 
 An interactive Shiny app for teaching Unit 3, Multiple Linear Regression, of
